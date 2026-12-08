@@ -6,6 +6,9 @@
 
 [English](./README.md) · [简体中文](./README.zh-CN.md)
 
+[![Live Demo](https://img.shields.io/badge/✨%20Live%20Demo-lumina.cpsa3.top-f4cf86?style=for-the-badge)](https://lumina.cpsa3.top)
+[![English Preview](https://img.shields.io/badge/English%20%22LOVE%20♡%22%20Demo-Try%20Now-1e3564?style=for-the-badge)](https://lumina.cpsa3.top/?lang=en&to=Luna&symbol=LOVE&date=2021-12-25)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-f4cf86.svg?style=flat-square)](./LICENSE)
 [![WebGL2](https://img.shields.io/badge/WebGL2-36%2C500%20GPU%20Particles-1e3564.svg?style=flat-square)](#engineering-highlights)
 [![Zero Dependencies](https://img.shields.io/badge/Initial%20Load-Zero%20External%20Requests-2c5f4e.svg?style=flat-square)](#engineering-highlights)
@@ -13,7 +16,11 @@
 
 <br />
 
-<img src="./assets/og-cover.png" alt="Lumina Memory Tree — 3D WebGL2 Particle Tree, Custom Constellation & Andromeda Fly-In Galaxy" width="960" />
+<a href="https://lumina.cpsa3.top" target="_blank">
+  <img src="./assets/og-cover.png" alt="Lumina Memory Tree — 3D WebGL2 Particle Tree, Custom Constellation & Andromeda Fly-In Galaxy" width="960" />
+</a>
+
+<sub>👆 Click the banner to experience the live WebGL2 demo at <a href="https://lumina.cpsa3.top"><b>lumina.cpsa3.top</b></a> (open the top-right Studio icon to customize &amp; export your own offline HTML gift!)</sub>
 
 </div>
 
@@ -78,7 +85,7 @@ Anyone — even with **zero coding experience** — can open the built-in **100%
 ## 🚀 Quick Start
 
 ### Option A — Non-Coders (30 Seconds, Zero Setup)
-1. Download [`public/index.html`](./public/index.html) and open it directly in Chrome, Safari, or Edge.
+1. Open the live demo at **[https://lumina.cpsa3.top](https://lumina.cpsa3.top)** (or download [`public/index.html`](./public/index.html) locally).
 2. Tap the **Studio** icon (top-right gallery button) to edit names, dates, 3D constellation symbol, photos, or MP3 audio.
 3. Click **Export Standalone HTML** to save your personalized offline gift file and send it privately.
 
@@ -112,10 +119,9 @@ Override any default right from the URL query string:
 | `timer` | `?timer=since` / `countdown` / `off` | Timer behavior (`off` hides timer cleanly) |
 | `theme` | `?theme=0` .. `4` | Starting luxury palette (`0` Gold, `1` Rose, `2` Ice, `3` Emerald, `4` Flow) |
 
-Example:
-```text
-https://your-demo-url/?lang=en&to=Luna&symbol=LOVE&theme=2&date=2023-12-25
-```
+Example (live clickable presets):
+- English + `LOVE ♡` + Glacial Blue: https://lumina.cpsa3.top/?lang=en&to=Luna&symbol=LOVE&theme=2&date=2023-12-25
+- Rose Quartz + `520 ♡` + Pure Holiday (no timer): https://lumina.cpsa3.top/?to=My%20Love&symbol=520&theme=1&timer=off
 
 ---
 

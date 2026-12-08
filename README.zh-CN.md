@@ -6,6 +6,9 @@
 
 [English](./README.md) · [简体中文](./README.zh-CN.md)
 
+[![在线体验](https://img.shields.io/badge/✨%20在线体验-lumina.cpsa3.top-f4cf86?style=for-the-badge)](https://lumina.cpsa3.top)
+[![柔雾粉银主题体验](https://img.shields.io/badge/🌸%20柔雾粉银%20·%20520♡-直达预览-5e2640?style=for-the-badge)](https://lumina.cpsa3.top/?lang=zh&symbol=520&theme=1)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-f4cf86.svg?style=flat-square)](./LICENSE)
 [![WebGL2](https://img.shields.io/badge/WebGL2-36%2C500%20GPU%20粒子-1e3564.svg?style=flat-square)](#硬核技术亮点)
 [![零外部依赖](https://img.shields.io/badge/首屏加载-0%20外部请求-2c5f4e.svg?style=flat-square)](#硬核技术亮点)
@@ -13,7 +16,11 @@
 
 <br />
 
-<img src="./assets/og-cover.png" alt="Lumina Memory Tree — 3D WebGL2 粒子圣诞树、自定义星图与仙女座银河" width="960" />
+<a href="https://lumina.cpsa3.top" target="_blank">
+  <img src="./assets/og-cover.png" alt="Lumina Memory Tree — 3D WebGL2 粒子圣诞树、自定义星图与仙女座银河" width="960" />
+</a>
+
+<sub>👆 点击封面图直接进入在线 Demo：<a href="https://lumina.cpsa3.top"><b>lumina.cpsa3.top</b></a>（点击右上角「定制工坊」即可 100% 本地修改照片、文案与 MP3 并导出单文件 HTML 送给 TA）</sub>
 
 </div>
 
@@ -78,7 +85,7 @@
 ## 🚀 快速上手
 
 ### 方式一：零代码普通用户（30 秒制作专属礼物）
-1. 下载 [`public/index.html`](./public/index.html) 直接用浏览器打开（或打开在线 Demo）。
+1. 直接打开在线 Demo **[https://lumina.cpsa3.top](https://lumina.cpsa3.top)**（或下载 [`public/index.html`](./public/index.html) 本地打开）。
 2. 点击右上角 **相册图标（定制工坊）**，替换名字、日期、3D 星图文字、合照或 MP3 配乐。
 3. 点击 **「一键导出专属单文件 HTML」**，把生成的新 HTML 文件直接发给对方即可离线打开。
 
@@ -112,10 +119,9 @@ python3 -m http.server 8080 -d public
 | `timer` | `?timer=since` / `countdown` / `off` | 计时模式（`off` 为纯节日隐藏计时器） |
 | `theme` | `?theme=0` ～ `4` | 默认高奢配色（0 流金 / 1 粉银 / 2 冰蓝 / 3 翡翠 / 4 流光） |
 
-示例：
-```text
-https://你的部署域名/?lang=zh&to=小星&symbol=520&theme=1&date=2024-05-20
-```
+实测可点击示例：
+- 中文柔雾粉银 ＋ `520 ♡`：https://lumina.cpsa3.top/?lang=zh&to=小星&symbol=520&theme=1&date=2024-05-20
+- 英文极光冰蓝 ＋ `LOVE ♡`：https://lumina.cpsa3.top/?lang=en&to=Luna&symbol=LOVE&theme=2&date=2023-12-25
 
 ---
 
