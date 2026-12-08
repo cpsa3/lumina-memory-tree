@@ -43,7 +43,7 @@ Customize any occasion directly via URL parameters — or click the top-right **
 Tap the top-right **🖐 Hand** icon on desktop or mobile to turn on **100% on-device 21-keypoint hand tracking** (powered by MediaPipe WASM — zero camera frames ever leave your device, zero impact on initial page load):
 
 <div align="center">
-  <img src="./assets/demo-gesture.jpg" alt="21-keypoint MediaPipe hand gesture PiP commanding the 24-degree Andromeda M31 galaxy in mid-air" width="820" />
+  <img src="./assets/demo-gesture.webp" alt="21-keypoint MediaPipe hand gesture PiP commanding the 24-degree Andromeda M31 galaxy in mid-air" width="820" />
   <br />
   <sub>Floating dark-glass 21-keypoint hand-tracking PiP — raise a hand in mid-air to morph, orbit &amp; flip memories</sub>
 </div>
@@ -65,21 +65,21 @@ Tap the top-right **🖐 Hand** icon on desktop or mobile to turn on **100% on-d
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="./assets/demo-tree-desktop.jpg" alt="36,500-Particle Luxury Christmas Tree with 3D Armillary Topper" /><br />
+      <img src="./assets/demo-tree-desktop.webp" alt="36,500-Particle Luxury Christmas Tree with 3D Armillary Topper" /><br />
       <sub><b>Mode 1 · 36,500-Particle Silk Tree</b><br />7-tier spruce silhouette, 3D armillary halo topper, progressive winter snow &amp; musical stave</sub>
     </td>
     <td align="center" width="50%">
-      <img src="./assets/demo-constellation.jpg" alt="Dynamic 3D Custom Symbol Constellation" /><br />
+      <img src="./assets/demo-constellation.webp" alt="Dynamic 3D Custom Symbol Constellation" /><br />
       <sub><b>Mode 2 · Live Custom 3D Constellation</b><br />Type any 1–8 chars (<code>520</code>, <code>10</code>, <code>LOVE</code>, <code>∞</code>) — GPU particles morph into it live</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="./assets/demo-galaxy-mobile.jpg" alt="24-Degree Oblique Andromeda M31 Galaxy Panorama" height="400" /><br />
+      <img src="./assets/demo-galaxy-mobile.webp" alt="24-Degree Oblique Andromeda M31 Galaxy Panorama" height="400" /><br />
       <sub><b>Mode 3 · 24° Andromeda M31 Panorama</b><br />3D ellipsoidal core bulge, 4 spiral bands with carved dark dust lanes &amp; orbiting Polaroids</sub>
     </td>
     <td align="center" width="50%">
-      <img src="./assets/demo-immerse-mobile.jpg" alt="Immersive 3D Dolly Fly-In Inside Andromeda Galaxy" height="400" /><br />
+      <img src="./assets/demo-immerse-mobile.webp" alt="Immersive 3D Dolly Fly-In Inside Andromeda Galaxy" height="400" /><br />
       <sub><b>Pinch-to-Fly Inside the Galaxy (up to 4.6×)</b><br />True 3D camera dolly pierces the outer spiral arms with near-lens 85mm cinema bokeh</sub>
     </td>
   </tr>

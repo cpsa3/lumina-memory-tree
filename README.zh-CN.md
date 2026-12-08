@@ -43,7 +43,7 @@ https://github.com/user-attachments/assets/1de5ffe6-fc01-45e7-a332-0475343ffa66
 点击页面右上角 **🖐 手势图标**，即可在电脑或手机上唤醒 **100% 本地端侧 21 点骨骼识别**（基于 MediaPipe WASM 按需加载，首屏零开销、视频帧绝不上传服务器；配合 `scripts/fetch-mediapipe.sh` 实现国内与 iOS Safari 同源秒开）：
 
 <div align="center">
-  <img src="./assets/demo-gesture.jpg" alt="右上角 21 点金色骨骼画中画实时隔空操控 24 度仙女座 M31 银河" width="820" />
+  <img src="./assets/demo-gesture.webp" alt="右上角 21 点金色骨骼画中画实时隔空操控 24 度仙女座 M31 银河" width="820" />
   <br />
   <sub>右上角悬浮黑金画中画实时追踪 21 个手部关键点 —— 隔空抬手即可切换星海形态、3D 旋镜与翻卡</sub>
 </div>
@@ -65,21 +65,21 @@ https://github.com/user-attachments/assets/1de5ffe6-fc01-45e7-a332-0475343ffa66
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="./assets/demo-tree-desktop.jpg" alt="36,500 粒子流金圣诞树与真 3D 浑天仪顶星" /><br />
+      <img src="./assets/demo-tree-desktop.webp" alt="36,500 粒子流金圣诞树与真 3D 浑天仪顶星" /><br />
       <sub><b>形态一 · 36,500 粒子流金圣诞树</b><br />7 层云杉轮廓、真 3D 双环浑天仪×钻星顶饰、渐进冬夜飘雪与音频律动五线谱</sub>
     </td>
     <td align="center" width="50%">
-      <img src="./assets/demo-constellation.jpg" alt="动态自定义 3D 字符星图" /><br />
+      <img src="./assets/demo-constellation.webp" alt="动态自定义 3D 字符星图" /><br />
       <sub><b>形态二 · 动态自定义 3D 星图</b><br />输入任意 1～8 字符（<code>520</code> / <code>10</code> / <code>LOVE</code> / <code>∞</code>），三万粒子实时旋聚</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="./assets/demo-galaxy-mobile.jpg" alt="24度斜掠仙女座 M31 银河全景" height="400" /><br />
+      <img src="./assets/demo-galaxy-mobile.webp" alt="24度斜掠仙女座 M31 银河全景" height="400" /><br />
       <sub><b>形态三 · 24° 仙女座 M31 斜掠全景</b><br />3D 椭球暖金银心核、四层紧致旋臂与暗尘带、黑金拍立得星环公转</sub>
     </td>
     <td align="center" width="50%">
-      <img src="./assets/demo-immerse-mobile.jpg" alt="双指放大 4.6 倍驶入仙女座星海深处" height="400" /><br />
+      <img src="./assets/demo-immerse-mobile.webp" alt="双指放大 4.6 倍驶入仙女座星海深处" height="400" /><br />
       <sub><b>双指真 3D 推镜驶入星海深处（最高 4.6×）</b><br />摄像机实体前推穿入外层旋臂，星尘从四周掠过并化作 85mm 电影前景散景</sub>
     </td>
   </tr>
