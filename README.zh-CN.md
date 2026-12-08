@@ -15,15 +15,13 @@
 [![零外部依赖](https://img.shields.io/badge/首屏加载-0%20外部请求-2c5f4e.svg?style=flat-square)](#硬核技术亮点)
 [![iOS Safari 深度适配](https://img.shields.io/badge/iOS%20Safari-静音破冰%20%2B%20真3D推镜-5e2640.svg?style=flat-square)](#硬核技术亮点)
 
-<br />
-
-<a href="https://lumina.cpsa3.top" target="_blank">
-  <img src="./assets/demo-hero.webp" alt="Lumina Memory Tree 实时渲染动图：礼盒解绑、高定 Didot 排版、21点 AI 隔空手势画中画驱动3D旋转、LOVE 立体星图与 4.6 倍穿入仙女座银河" width="900" />
-</a>
-
-<sub>👆 <b>24-bit 实机录屏动图（含 21 点 AI 隔空手势实时控场）</b> — 点击直接打开在线体验 <a href="https://lumina.cpsa3.top"><b>lumina.cpsa3.top</b></a>（点击右上角 🖐 开启隔空手势，或点「定制工坊」导出纯离线单文件 HTML 送给 TA）</sub>
-
 </div>
+
+https://github.com/user-attachments/assets/1de5ffe6-fc01-45e7-a332-0475343ffa66
+
+<p align="center">
+  <sub>🎬 <b>24 秒实机有声宣传片（内置合成《卡农》配乐 ＋ 21 点 AI 隔空手势控场）</b> — 点击上方播放并开启声音，或直接在线体验 <a href="https://lumina.cpsa3.top"><b>lumina.cpsa3.top</b></a></sub>
+</p>
 
 ---
 

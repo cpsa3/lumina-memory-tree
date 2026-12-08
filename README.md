@@ -15,15 +15,13 @@
 [![Zero Dependencies](https://img.shields.io/badge/Initial%20Load-Zero%20External%20Requests-2c5f4e.svg?style=flat-square)](#engineering-highlights)
 [![iOS Safari Ready](https://img.shields.io/badge/iOS%20Safari-Silent%20Audio%20%2B%20Pinch%203D-5e2640.svg?style=flat-square)](#engineering-highlights)
 
-<br />
-
-<a href="https://lumina.cpsa3.top" target="_blank">
-  <img src="./assets/demo-hero.webp" alt="Lumina Memory Tree live WebGL2 preview: gift box untying, Paris Didot typography, 21-keypoint AI hand gesture PiP driving 3D orbit, LOVE constellation, and 4.6x fly-in inside Andromeda M31 galaxy" width="900" />
-</a>
-
-<sub>👆 <b>Live 24-bit WebGL2 preview (with 21-keypoint hand-gesture control)</b> — click anywhere above to launch <a href="https://lumina.cpsa3.top"><b>lumina.cpsa3.top</b></a> (tap the top-right 🖐 icon for mid-air hand gestures, or Studio to export your own offline HTML gift!)</sub>
-
 </div>
+
+https://github.com/user-attachments/assets/1de5ffe6-fc01-45e7-a332-0475343ffa66
+
+<p align="center">
+  <sub>🎬 <b>24s live WebGL2 demo with synthesized <i>Canon in D</i> audio &amp; 21-keypoint AI hand gestures</b> — unmute &amp; click ▶ above, or launch <a href="https://lumina.cpsa3.top"><b>lumina.cpsa3.top</b></a> directly</sub>
+</p>
 
 ---
 
