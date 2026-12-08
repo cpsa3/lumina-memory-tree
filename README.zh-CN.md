@@ -11,16 +11,17 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-f4cf86.svg?style=flat-square)](./LICENSE)
 [![WebGL2](https://img.shields.io/badge/WebGL2-36%2C500%20GPU%20粒子-1e3564.svg?style=flat-square)](#硬核技术亮点)
+[![隔空手势](https://img.shields.io/badge/AI%20隔空手势-21点本地骨骼识别-8f6024.svg?style=flat-square)](#-摄像头隔空手势控制)
 [![零外部依赖](https://img.shields.io/badge/首屏加载-0%20外部请求-2c5f4e.svg?style=flat-square)](#硬核技术亮点)
 [![iOS Safari 深度适配](https://img.shields.io/badge/iOS%20Safari-静音破冰%20%2B%20真3D推镜-5e2640.svg?style=flat-square)](#硬核技术亮点)
 
 <br />
 
 <a href="https://lumina.cpsa3.top" target="_blank">
-  <img src="./assets/demo-hero.webp" alt="Lumina Memory Tree 实时渲染动图：礼盒解绑、36,500 粒子圣诞树、柔雾粉银流星、LOVE 立体星图与 4.6 倍穿入仙女座银河" width="900" />
+  <img src="./assets/demo-hero.webp" alt="Lumina Memory Tree 实时渲染动图：礼盒解绑、高定 Didot 排版、21点 AI 隔空手势画中画驱动3D旋转、LOVE 立体星图与 4.6 倍穿入仙女座银河" width="900" />
 </a>
 
-<sub>👆 <b>24-bit 实机录屏动图</b> — 点击直接打开在线体验 <a href="https://lumina.cpsa3.top"><b>lumina.cpsa3.top</b></a>（点击右上角「定制工坊」即可 100% 本地修改照片、文案与 MP3 并导出纯离线单文件 HTML 送给 TA）</sub>
+<sub>👆 <b>24-bit 实机录屏动图（含 21 点 AI 隔空手势实时控场）</b> — 点击直接打开在线体验 <a href="https://lumina.cpsa3.top"><b>lumina.cpsa3.top</b></a>（点击右上角 🖐 开启隔空手势，或点「定制工坊」导出纯离线单文件 HTML 送给 TA）</sub>
 
 </div>
 
@@ -36,6 +37,28 @@
 | 🌸 **浪漫表白 / 周年惊喜** | 柔雾粉银 · `520 ♡` · 中文高定版 | [**体验柔雾粉银 `520 ♡` →**](https://lumina.cpsa3.top/?lang=zh&to=小星&symbol=520&theme=1&date=2024-05-20) |
 | ❄️ **跨年 / 新年祝福** | 极光冰蓝 · `2026 ♡` · 纯节日无计时 | [**体验极光冰蓝 `2026 ♡` →**](https://lumina.cpsa3.top/?lang=zh&to=好朋友&title=Happy%20New%20Year&blessing=2026%20新年快乐&symbol=2026&theme=2&timer=off) |
 | 🎂 **生日星河贺卡（英文）** | 鎏金翡翠 · `LOVE ♡` · 国际双语展示 | [**体验英文 `LOVE ♡` →**](https://lumina.cpsa3.top/?lang=en&to=Luna&symbol=LOVE&theme=3&date=2023-12-25) |
+
+---
+
+## 🖐 摄像头隔空手势控制
+
+点击页面右上角 **🖐 手势图标**，即可在电脑或手机上唤醒 **100% 本地端侧 21 点骨骼识别**（基于 MediaPipe WASM 按需加载，首屏零开销、视频帧绝不上传服务器；配合 `scripts/fetch-mediapipe.sh` 实现国内与 iOS Safari 同源秒开）：
+
+<div align="center">
+  <img src="./assets/demo-gesture.jpg" alt="右上角 21 点金色骨骼画中画实时隔空操控 24 度仙女座 M31 银河" width="820" />
+  <br />
+  <sub>右上角悬浮黑金画中画实时追踪 21 个手部关键点 —— 隔空抬手即可切换星海形态、3D 旋镜与翻卡</sub>
+</div>
+
+<br />
+
+| 手势动作 | 实时 3D 控场效果 |
+| :---: | :--- |
+| ✊ **握拳** | 将 36,500 颗星尘平滑聚回 **流金圣诞树** |
+| ✌️ **比耶** | 三万星尘实时旋聚成自定义 **3D 字符星图**（`520 ♡` / `LOVE ♡` / `2026 ♡`） |
+| 🖐 **张开五指** | 瞬间绽放 **24° 斜掠仙女座 M31 银河**，展示四层紧致旋臂与暗尘带 |
+| 👌 **捏合食指与拇指** | 隔空摘取眼前 **3D 黑金拍立得记忆卡**；再次捏合 180° 翻转阅读背面悄悄话 |
+| 👋 **挥动手掌** | 随手掌轨迹隔空 **3D 自由旋转与俯仰**，自带真实惯性阻尼 |
 
 ---
 

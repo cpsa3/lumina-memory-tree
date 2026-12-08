@@ -42,10 +42,11 @@
       --glass-bg: rgba(9, 11, 22, 0.44);
       --glass-border: rgba(244, 207, 134, 0.22);
       --target-size: 36px;
-      --font-serif: "Songti SC", "Hiragino Mincho ProN", "STSong", "Noto Serif SC", "Source Han Serif SC", Georgia, serif;
-      --font-script: "Snell Roundhand", "Brush Script MT", "Apple Chancery", Georgia, cursive;
+      --font-display: "Didot", "Bodoni 72", "Bodoni MT", "Baskerville", Georgia, "Songti SC", "Hiragino Mincho ProN", "STSong", "Noto Serif SC", "Source Han Serif SC", serif;
+      --font-serif: "Baskerville", "Palatino Linotype", Palatino, Georgia, "Songti SC", "Hiragino Mincho ProN", "STSong", "Noto Serif SC", "Source Han Serif SC", serif;
+      --font-script: "Snell Roundhand", "Zapfino", "Brush Script MT", "Apple Chancery", Georgia, cursive;
       --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
-      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      --font-sans: "Avenir Next", -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
     }
 
     @media (pointer: coarse) {
@@ -516,14 +517,15 @@
       align-items: baseline;
       justify-content: center;
       gap: 0.14em 0.3em;
-      font-family: var(--font-serif);
+      font-family: var(--font-display);
       font-variant-numeric: tabular-nums;
       margin-bottom: 0.52rem;
     }
 
     .timer-num {
-      font-size: clamp(1.42rem, 1.04rem + 1.5vw, 2.45rem);
-      font-weight: 500;
+      font-size: clamp(1.48rem, 1.08rem + 1.55vw, 2.52rem);
+      font-weight: 400;
+      letter-spacing: 0.025em;
       background: linear-gradient(180deg, #ffffff 0%, #fce3aa 100%);
       -webkit-background-clip: text;
       background-clip: text;
@@ -532,6 +534,7 @@
     }
 
     .timer-unit {
+      font-family: var(--font-serif);
       font-size: clamp(0.76rem, 0.7rem + 0.28vw, 0.94rem);
       color: var(--text-muted);
       margin-inline-end: 0.1em;
@@ -545,10 +548,11 @@
     }
 
     .story-blessing {
-      font-family: var(--font-serif);
+      font-family: var(--font-display);
       font-size: clamp(1.42rem, 1.05rem + 1.45vw, 2.52rem);
-      font-weight: 500;
-      letter-spacing: 0.14em;
+      font-weight: 400;
+      line-height: 1.2;
+      letter-spacing: 0.13em;
       text-wrap: balance;
       background: linear-gradient(90deg, #fff9e6 0%, #f4cf86 52%, #ffd7e4 100%);
       -webkit-background-clip: text;
@@ -561,10 +565,68 @@
     .story-subtitle {
       font-family: var(--font-serif);
       font-size: clamp(0.8rem, 0.72rem + 0.34vw, 0.98rem);
-      letter-spacing: 0.15em;
-      color: rgba(255, 246, 232, 0.8);
+      letter-spacing: 0.13em;
+      color: rgba(255, 246, 232, 0.82);
       text-wrap: pretty;
       text-shadow: 0 1px 12px rgba(2, 3, 10, 0.9);
+    }
+
+    /* Paris Haute-Couture Didot + Baskerville Optical Tracking for Latin / English */
+    :lang(en) .story-since {
+      font-family: var(--font-sans);
+      font-size: clamp(0.68rem, 0.62rem + 0.22vw, 0.78rem);
+      font-weight: 400;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(235, 228, 214, 0.66);
+    }
+
+    :lang(en) .timer-unit {
+      font-style: italic;
+      opacity: 0.76;
+    }
+
+    :lang(en) .story-blessing {
+      font-size: clamp(1.62rem, 1.18rem + 1.72vw, 2.78rem);
+      letter-spacing: 0.025em;
+      line-height: 1.15;
+    }
+
+    :lang(en) .story-subtitle {
+      font-style: italic;
+      font-size: clamp(0.88rem, 0.78rem + 0.36vw, 1.06rem);
+      letter-spacing: 0.02em;
+      line-height: 1.5;
+    }
+
+    :lang(en) .intro-badge,
+    :lang(en) .milestone-pill,
+    :lang(en) .toast,
+    :lang(en) .track-pill,
+    :lang(en) .gesture-status {
+      letter-spacing: 0.04em;
+    }
+
+    :lang(en) .intro-prompt {
+      letter-spacing: 0.06em;
+    }
+
+    :lang(en) .polaroid-caption h1 {
+      font-family: var(--font-display);
+      font-weight: 400;
+      letter-spacing: 0.02em;
+    }
+
+    :lang(en) .polaroid-back-note {
+      font-style: italic;
+      letter-spacing: 0.015em;
+      line-height: 1.72;
+    }
+
+    :lang(en) .studio-head h1 {
+      font-family: var(--font-display);
+      font-weight: 400;
+      letter-spacing: 0.03em;
     }
 
     /* Bottom Control Dock (Sleek, Low-Noise Frosted Glass) */
@@ -1588,8 +1650,12 @@
       }
       .story-blessing {
         font-size: clamp(1.34rem, 1.04rem + 1.5vw, 1.56rem);
-        letter-spacing: 0.14em;
+        letter-spacing: 0.13em;
         margin-bottom: 0.18rem;
+      }
+      :lang(en) .story-blessing {
+        font-size: clamp(1.44rem, 1.12rem + 1.5vw, 1.72rem);
+        letter-spacing: 0.025em;
       }
       .mobile-swap-stage {
         display: flex;
@@ -1641,14 +1707,14 @@
         align-items: baseline;
         justify-content: center;
         gap: 0.12em;
-        font-family: var(--font-serif);
+        font-family: var(--font-display);
         font-variant-numeric: tabular-nums;
         line-height: 1.15;
         white-space: nowrap;
       }
       .ms-timer strong {
-        font-size: 1.12rem;
-        font-weight: 500;
+        font-size: 1.16rem;
+        font-weight: 400;
         background: linear-gradient(180deg, #ffffff 0%, #fce3aa 100%);
         -webkit-background-clip: text;
         background-clip: text;
@@ -1682,6 +1748,23 @@
         color: rgba(244, 207, 134, 0.72);
         text-shadow: 0 1px 10px rgba(2, 3, 10, 0.9);
         white-space: nowrap;
+      }
+      :lang(en) .ms-since {
+        font-family: var(--font-sans);
+        font-size: 0.66rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+      :lang(en) .ms-poem {
+        font-style: italic;
+        font-size: 0.88rem;
+        letter-spacing: 0.02em;
+      }
+      :lang(en) .ms-era {
+        font-family: var(--font-sans);
+        font-size: 0.62rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
       }
       .ms-dots {
         display: inline-flex;
@@ -2281,7 +2364,7 @@
         en: {
           recipient: 'My Dearest',
           festivalTitle: 'Merry Christmas',
-          blessingTitle: 'Merry Christmas, My Love',
+          blessingTitle: 'Starlight Forever, My Love',
           blessingSubtitle: 'Through every winter snow, may starlight always guide us home',
           constellationText: '520',
           whispers: [
