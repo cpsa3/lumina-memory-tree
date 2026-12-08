@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+node_modules/
+.wrangler/
+.vercel/
+dist/
+*.log
+
+# Optional self-hosted MediaPipe assets (~17.5 MB) downloaded via scripts/fetch-mediapipe.sh
+# Comment out the line below if you prefer vendoring them directly in Git.
+public/mediapipe/

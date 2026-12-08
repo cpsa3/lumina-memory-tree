@@ -1,0 +1,61 @@
+{
+  "lang": "auto",
+  "recipient": "Luna",
+  "festivalTitle": "Merry Christmas",
+  "badgeText": "2021.12.25 — 2026 · Starlight",
+  "timerMode": "since",
+  "startDateISO": "2021-12-25T00:00:00+08:00",
+  "startDateLabel": "",
+  "blessingTitle": "Merry Christmas, Luna",
+  "blessingSubtitle": "Through every winter snow, may starlight always guide us home",
+  "constellationText": "520",
+  "defaultTheme": 0,
+  "whispers": [
+    "Merry Christmas & Endless Starlight ✨",
+    "36,500 WebGL2 stars woven just for you",
+    "Pinch to fly straight into the Andromeda galaxy",
+    "Here is to every memory yet to come ♡"
+  ],
+  "memories": [
+    {
+      "year": "2021",
+      "title": "First Snow · Where It Began",
+      "note": "Every great constellation starts with a single spark on a quiet winter night.",
+      "photo": ""
+    },
+    {
+      "year": "2022",
+      "title": "Strolling Under Starlight",
+      "note": "Late-night talks and shared skies quietly folded into golden light.",
+      "photo": ""
+    },
+    {
+      "year": "2023",
+      "title": "Warmth in Everyday Moments",
+      "note": "Ordinary days turn luminous the moment we share them together.",
+      "photo": ""
+    },
+    {
+      "year": "2024",
+      "title": "Oceans & Horizons",
+      "note": "Every sunset and journey we chased still shimmers in this memory ring.",
+      "photo": ""
+    },
+    {
+      "year": "2025",
+      "title": "Quiet Constellations",
+      "note": "Through every turning season, thank you for being my constant North Star.",
+      "photo": ""
+    },
+    {
+      "year": "2026",
+      "title": "Tonight · Starlight Forever",
+      "note": "May this galaxy of memories carry all my warmest wishes to you.",
+      "photo": ""
+    }
+  ],
+  "customAudio": {
+    "name": "",
+    "dataUrl": ""
+  }
+}
