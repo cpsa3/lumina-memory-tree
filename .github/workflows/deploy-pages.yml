@@ -1,8 +1,8 @@
 name: Deploy to GitHub Pages
 
 on:
-  push:
-    branches: ["main"]
+  # Manual trigger by default (primary demo deploys via Cloudflare Workers).
+  # Fork users can run this workflow once from Actions -> Deploy to GitHub Pages.
   workflow_dispatch:
 
 permissions:

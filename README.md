@@ -138,7 +138,7 @@ npx serve public
 | Platform | Setup |
 | :--- | :--- |
 | **Cloudflare Workers** | Connect repo in Cloudflare Dashboard (reads [`wrangler.jsonc`](./wrangler.jsonc) automatically) and set **Build command** to `bash scripts/fetch-mediapipe.sh`. |
-| **GitHub Pages** | Fork repo → **Settings → Pages → Source: GitHub Actions**. [`.github/workflows/deploy-pages.yml`](./.github/workflows/deploy-pages.yml) fetches MediaPipe assets and deploys `./public` automatically. |
+| **GitHub Pages** | Fork repo → **Settings → Pages → Source: GitHub Actions** → open **Actions → Deploy to GitHub Pages → Run workflow**. [`.github/workflows/deploy-pages.yml`](./.github/workflows/deploy-pages.yml) fetches MediaPipe assets and deploys `./public`. |
 | **Vercel** | Import repo in Vercel (reads [`vercel.json`](./vercel.json)) and optionally set Build Command to `bash scripts/fetch-mediapipe.sh`. |
 
 ---

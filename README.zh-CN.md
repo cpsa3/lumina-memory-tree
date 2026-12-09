@@ -138,7 +138,7 @@ npx serve public
 | 平台 | 配置说明 |
 | :--- | :--- |
 | **Cloudflare Workers** | 后台关联仓库自动识别 [`wrangler.jsonc`](./wrangler.jsonc)，将 **Build command** 设为 `bash scripts/fetch-mediapipe.sh` 即可同时启用全球 HTTPS 与同源手势模型。 |
-| **GitHub Pages** | Fork 仓库 → **Settings → Pages → Source 选择 GitHub Actions**，[`.github/workflows/deploy-pages.yml`](./.github/workflows/deploy-pages.yml) 会自动拉取手势资源并发布 `./public`。 |
+| **GitHub Pages** | Fork 仓库 → **Settings → Pages → Source 选择 GitHub Actions** → 进入 **Actions → Deploy to GitHub Pages → Run workflow** 手动触发，[`.github/workflows/deploy-pages.yml`](./.github/workflows/deploy-pages.yml) 会自动拉取手势资源并发布 `./public`。 |
 | **Vercel** | 导入仓库自动读取 [`vercel.json`](./vercel.json)，可选在 Build Command 填入 `bash scripts/fetch-mediapipe.sh`。 |
 
 ---
